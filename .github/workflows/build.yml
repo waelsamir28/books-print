@@ -13,9 +13,9 @@ jobs:
         with:
           dotnet-version: '8.0.x'
       - name: Restore
-        run: dotnet restore
+        run: dotnet restore src/ALG.Books/ALG.Books.csproj
       - name: Publish Single File
-        run: dotnet publish -c Release -r win-x64 --self-contained true /p:PublishSingleFile=true /p:IncludeNativeLibrariesForSelfExtract=true -o publish
+        run: dotnet publish src/ALG.Books/ALG.Books.csproj -c Release -r win-x64 --self-contained true /p:PublishSingleFile=true /p:IncludeNativeLibrariesForSelfExtract=true -o publish
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:

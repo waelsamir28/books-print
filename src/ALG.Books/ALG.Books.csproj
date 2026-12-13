@@ -6,6 +6,7 @@
     <LangVersion>12</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <AssemblyName>ALG-BOOKS</AssemblyName>
     <ApplicationIcon>Assets/Icons/app.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>
