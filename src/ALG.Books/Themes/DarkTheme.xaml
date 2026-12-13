@@ -1,0 +1,8 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Dark theme resources for ALG-BOOKS -->
+    <SolidColorBrush x:Key="PrimaryBrush" Color="#3B82F6" />
+    <SolidColorBrush x:Key="AccentBrush" Color="#F59E0B" />
+    <SolidColorBrush x:Key="BackgroundBrush" Color="#111827" />
+    <SolidColorBrush x:Key="ForegroundBrush" Color="#F9FAFB" />
+</ResourceDictionary>

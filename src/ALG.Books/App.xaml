@@ -8,7 +8,7 @@
         <ResourceDictionary Source="Themes/DarkTheme.xaml" />
       </ResourceDictionary.MergedDictionaries>
       <Style TargetType="Window">
-        <Setter Property="FontFamily" Value="Assets/Fonts/Cairo-Regular.ttf#Cairo" />
+        <Setter Property="FontFamily" Value="Tahoma" />
         <Setter Property="FlowDirection" Value="RightToLeft" />
       </Style>
     </ResourceDictionary>
