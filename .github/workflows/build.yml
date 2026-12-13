@@ -3,6 +3,10 @@ on:
   push:
     branches: [ main ]
   workflow_dispatch:
+
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: windows-latest
@@ -21,3 +25,14 @@ jobs:
         with:
           name: ALG-BOOKS
           path: publish/ALG-BOOKS.exe
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ALG-BOOKS
+          name: ALG-BOOKS (latest build)
+          files: publish/ALG-BOOKS.exe
+          overwrite: true
+          body: |
+            Automated build of ALG-BOOKS.exe
+            - Self-contained, single-file, win-x64
+            - .NET 8 (WPF)
